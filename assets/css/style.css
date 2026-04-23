@@ -1,0 +1,353 @@
+/* 
+   Vehicle Rental System - Simple & Clean CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #d6e5f4;
+  color: #0a101a;
+  line-height: 1.6;
+}
+
+/* 
+   Layout & Containers */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+main {
+  padding: 2rem 0;
+  min-height: calc(100vh - 180px);
+}
+
+/* Header & Navigation */
+
+header {
+  background: linear-gradient(135deg, #02074e 0%, #1d4078 100%);
+  color: white;
+  padding: 1.2rem 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-content h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.header-subtitle {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-top: 0.25rem;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.nav-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-item {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.admin-item {
+  background: rgba(255, 255, 255, 0.2);
+}
+.logout-item {
+  color: #fee2e2 !important;
+}
+.logout-item:hover {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+.user-welcome {
+  font-weight: 500;
+}
+
+.admin-badge {
+  background: #fbbf24;
+  color: #92400e;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  margin-left: 0.5rem;
+}
+
+/* Alerts */
+
+.alert {
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  font-weight: 500;
+}
+
+.alert-success {
+  background: #ecfdf5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+.alert-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border-left: 4px solid #ef4444;
+}
+.alert-info {
+  background: #eff6ff;
+  color: #1e40af;
+  border-left: 4px solid #3b82f6;
+}
+
+/* Forms */
+
+.form-container {
+  max-width: 480px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.form-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #64748b;
+}
+
+/* Buttons*/
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.btn-secondary:hover {
+  background: #cbd5e1;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #94a3b8;
+  color: #1e293b;
+}
+
+.btn-outline:hover {
+  background: #f1f5f9;
+}
+
+.btn-small {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+.btn-book {
+  background: #10b981;
+  color: white;
+}
+.btn-book:hover {
+  background: #059669;
+}
+.btn-edit {
+  background: #f59e0b;
+  color: white;
+}
+.btn-edit:hover {
+  background: #d97706;
+}
+.btn-delete {
+  background: #ef4444;
+  color: white;
+}
+.btn-delete:hover {
+  background: #dc2626;
+}
+
+/*Vehicle Cards & Grid */
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.vehicle-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.vehicle-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.vehicle-card h4 {
+  padding: 1.25rem 1.25rem 0.5rem;
+  font-size: 1.25rem;
+  color: #1e293b;
+}
+
+.vehicle-card .type {
+  padding: 0 1.25rem;
+  color: #646f7e;
+  font-size: 0.95rem;
+}
+
+.vehicle-card .color {
+  padding: 0.25rem 1.25rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.vehicle-card .price {
+  padding: 0.75rem 1.25rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+.vehicle-card .number-plate {
+  padding: 0 1.25rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 0 1.25rem 1rem;
+}
+
+.status-available {
+  background: #d1fae5;
+  color: #065f46;
+}
+.status-unavailable {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.card-actions {
+  padding: 0 1.25rem 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/*Footer*/
+footer {
+  background: #02074e;
+  color: #cbd5e1;
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 3rem;
+}
+
+footer h5 {
+  color: white;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+footer p {
+  font-size: 0.95rem;
+}
+
+/* Responsive Adjustments*/
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-section {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .form-container {
+    margin: 1.5rem 1rem;
+    padding: 1.5rem;
+  }
+}
